@@ -25,7 +25,7 @@
 
                     <!-- BUSCADOR -->
                     <form action="/shop" method="get" class="isekai-search" role="search">
-                        <input type="search" name="search" placeholder="Buscar productos..." autocomplete="off" aria-label="Buscar productos"/>
+                        <input type="search" name="search" placeholder="Buscar" autocomplete="off" aria-label="Buscar productos"/>
                         <button type="submit" aria-label="Buscar" title="Buscar">
                             <span class="fa fa-search"/>
                         </button>
